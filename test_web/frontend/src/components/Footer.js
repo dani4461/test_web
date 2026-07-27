@@ -25,10 +25,10 @@ function Footer() {
         <div className="footer-section">
           <h3>Follow Us</h3>
           <div className="social-links">
-            <a href="#"><i className="fab fa-facebook"></i></a>
-            <a href="#"><i className="fab fa-twitter"></i></a>
-            <a href="#"><i className="fab fa-instagram"></i></a>
-            <a href="#"><i className="fab fa-linkedin"></i></a>
+            <button type="button" className="social-link" aria-label="Facebook"><i className="fab fa-facebook"></i></button>
+            <button type="button" className="social-link" aria-label="Twitter"><i className="fab fa-twitter"></i></button>
+            <button type="button" className="social-link" aria-label="Instagram"><i className="fab fa-instagram"></i></button>
+            <button type="button" className="social-link" aria-label="LinkedIn"><i className="fab fa-linkedin"></i></button>
           </div>
         </div>
       </div>

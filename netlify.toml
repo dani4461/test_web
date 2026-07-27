@@ -1,0 +1,4 @@
+[build]
+  base = "test_web/frontend"
+  command = "npm install && npm run build"
+  publish = "build"
