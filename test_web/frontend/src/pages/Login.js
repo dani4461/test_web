@@ -85,7 +85,7 @@ function Login({ onLogin }) {
               <input type="checkbox" />
               Remember me
             </label>
-            <a href="#" className="forgot-password">Forgot Password?</a>
+            <button type="button" className="forgot-password">Forgot Password?</button>
           </div>
 
           <button type="submit" className="btn btn-primary btn-full" disabled={loading}>
